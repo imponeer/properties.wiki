@@ -1,3 +1,9 @@
+---
+title: Pandoc User's Guide
+author: John MacFarlane
+date: February 15, 2020
+---
+
 # Imponeer\Properties\Types\BooleanType  
 
 Defines boolean type
