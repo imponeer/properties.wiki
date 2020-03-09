@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Properties\CommonProperties\Docxode  
+# Imponeer\Properties\CommonProperties\Docxode
 
 
 
@@ -28,7 +28,7 @@ Imponeer\Properties\CommonProperties\Doxcode
 
 
 
-### Docxode::__construct  
+### Docxode::__construct
 
 **Description**
 
@@ -36,9 +36,9 @@ Imponeer\Properties\CommonProperties\Doxcode
  __construct (void)
 ```
 
- 
 
- 
+
+
 
 **Parameters**
 

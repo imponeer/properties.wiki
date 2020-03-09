@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Properties\Exceptions\MimeTypeIsNotAllowedException  
+# Imponeer\Properties\Exceptions\MimeTypeIsNotAllowedException
 
 This exception is throw when mimetype is not allowed
 
@@ -34,7 +34,7 @@ Exception
 
 
 
-### MimeTypeIsNotAllowedException::getAllowedMimetypes  
+### MimeTypeIsNotAllowedException::getAllowedMimetypes
 
 **Description**
 
@@ -42,9 +42,9 @@ Exception
 public getAllowedMimetypes (void)
 ```
 
-Get allowed mimetypes list 
+Get allowed mimetypes list
 
- 
+
 
 **Parameters**
 
@@ -60,7 +60,7 @@ Get allowed mimetypes list
 <hr />
 
 
-### MimeTypeIsNotAllowedException::getMimetype  
+### MimeTypeIsNotAllowedException::getMimetype
 
 **Description**
 
@@ -68,9 +68,9 @@ Get allowed mimetypes list
 public getMimetype (void)
 ```
 
-Get current mimetype 
+Get current mimetype
 
- 
+
 
 **Parameters**
 

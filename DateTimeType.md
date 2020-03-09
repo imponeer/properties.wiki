@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Properties\Types\DateTimeType  
+# Imponeer\Properties\Types\DateTimeType
 
 Defines date & time type
 

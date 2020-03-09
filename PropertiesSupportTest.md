@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Properties\Tests\PropertiesSupportTest  
+# Imponeer\Properties\Tests\PropertiesSupportTest
 
 
 
@@ -285,7 +285,7 @@ PHPUnit_Framework_Constraint_LessThan matcher object.|
 
 
 
-### PropertiesSupportTest::setUp  
+### PropertiesSupportTest::setUp
 
 **Description**
 
@@ -293,9 +293,9 @@ PHPUnit_Framework_Constraint_LessThan matcher object.|
 public setUp (void)
 ```
 
-Set ups test 
+Set ups test
 
- 
+
 
 **Parameters**
 
@@ -309,7 +309,7 @@ Set ups test
 <hr />
 
 
-### PropertiesSupportTest::testInitVars  
+### PropertiesSupportTest::testInitVars
 
 **Description**
 
@@ -317,9 +317,9 @@ Set ups test
 public testInitVars (void)
 ```
 
-Tests if initVars works 
+Tests if initVars works
 
- 
+
 
 **Parameters**
 
@@ -333,7 +333,7 @@ Tests if initVars works
 <hr />
 
 
-### PropertiesSupportTest::testNeededPublicMethods  
+### PropertiesSupportTest::testNeededPublicMethods
 
 **Description**
 
@@ -341,9 +341,9 @@ Tests if initVars works
 public testNeededPublicMethods (void)
 ```
 
-Tests that all needed public methods exists 
+Tests that all needed public methods exists
 
- 
+
 
 **Parameters**
 

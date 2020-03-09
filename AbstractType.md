@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Properties\AbstractType  
+# Imponeer\Properties\AbstractType
 
 
 
@@ -25,7 +25,7 @@
 
 
 
-### AbstractType::__construct  
+### AbstractType::__construct
 
 **Description**
 
@@ -33,20 +33,20 @@
 public __construct (object $parent, mixed $defaultValue, bool $required, null|array $otherCfg)
 ```
 
-Constructor. 
+Constructor.
 
- 
+
 
 **Parameters**
 
 * `(object) $parent`
-: Property support implemented class  
+: Property support implemented class
 * `(mixed) $defaultValue`
-: Default value  
+: Default value
 * `(bool) $required`
-: Is required?  
+: Is required?
 * `(null|array) $otherCfg`
-: Other config data  
+: Other config data
 
 **Return Values**
 
@@ -56,7 +56,7 @@ Constructor.
 <hr />
 
 
-### AbstractType::get  
+### AbstractType::get
 
 **Description**
 
@@ -64,9 +64,9 @@ Constructor.
 public get (void)
 ```
 
-Get value without formating 
+Get value without formating
 
- 
+
 
 **Parameters**
 
@@ -82,7 +82,7 @@ Get value without formating
 <hr />
 
 
-### AbstractType::getForDisplay  
+### AbstractType::getForDisplay
 
 **Description**
 
@@ -90,9 +90,9 @@ Get value without formating
 public getForDisplay (void)
 ```
 
-Return for display 
+Return for display
 
- 
+
 
 **Parameters**
 
@@ -108,7 +108,7 @@ Return for display
 <hr />
 
 
-### AbstractType::getForEdit  
+### AbstractType::getForEdit
 
 **Description**
 
@@ -116,9 +116,9 @@ Return for display
 public getForEdit (void)
 ```
 
-Return value for editing 
+Return value for editing
 
- 
+
 
 **Parameters**
 
@@ -134,7 +134,7 @@ Return value for editing
 <hr />
 
 
-### AbstractType::getForForm  
+### AbstractType::getForForm
 
 **Description**
 
@@ -142,9 +142,9 @@ Return value for editing
 public getForForm (void)
 ```
 
-Get value for form 
+Get value for form
 
- 
+
 
 **Parameters**
 
@@ -160,7 +160,7 @@ Get value for form
 <hr />
 
 
-### AbstractType::isDefined  
+### AbstractType::isDefined
 
 **Description**
 
@@ -168,9 +168,9 @@ Get value for form
 public isDefined (void)
 ```
 
-Is defined (is set)? 
+Is defined (is set)?
 
- 
+
 
 **Parameters**
 
@@ -186,7 +186,7 @@ Is defined (is set)?
 <hr />
 
 
-### AbstractType::isDeprecatedType  
+### AbstractType::isDeprecatedType
 
 **Description**
 
@@ -194,9 +194,9 @@ Is defined (is set)?
 public isDeprecatedType (void)
 ```
 
-Returns if current type is one of deprecated types 
+Returns if current type is one of deprecated types
 
- 
+
 
 **Parameters**
 
@@ -212,7 +212,7 @@ Returns if current type is one of deprecated types
 <hr />
 
 
-### AbstractType::reset  
+### AbstractType::reset
 
 **Description**
 
@@ -220,9 +220,9 @@ Returns if current type is one of deprecated types
 public reset (void)
 ```
 
-Reset value to default 
+Reset value to default
 
- 
+
 
 **Parameters**
 
@@ -236,7 +236,7 @@ Reset value to default
 <hr />
 
 
-### AbstractType::set  
+### AbstractType::set
 
 **Description**
 
@@ -244,14 +244,14 @@ Reset value to default
 public set ( $value)
 ```
 
-Set value 
+Set value
 
- 
+
 
 **Parameters**
 
 * `() $value`
-:  to set  
+:  to set
 
 **Return Values**
 
@@ -261,7 +261,7 @@ Set value
 <hr />
 
 
-### AbstractType::setFromRequest  
+### AbstractType::setFromRequest
 
 **Description**
 
@@ -269,14 +269,14 @@ Set value
 public setFromRequest (mixed $key)
 ```
 
-Set var from request 
+Set var from request
 
- 
+
 
 **Parameters**
 
 * `(mixed) $key`
-: Key to read  
+: Key to read
 
 **Return Values**
 

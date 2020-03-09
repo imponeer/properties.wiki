@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Properties\Exceptions\ValidationRuleNotPassedException  
+# Imponeer\Properties\Exceptions\ValidationRuleNotPassedException
 
 This exception is raised when validation fails
 
@@ -33,7 +33,7 @@ Exception
 
 
 
-### ValidationRuleNotPassedException::getValue  
+### ValidationRuleNotPassedException::getValue
 
 **Description**
 
@@ -41,9 +41,9 @@ Exception
 public getValue (void)
 ```
 
-Get linked value 
+Get linked value
 
- 
+
 
 **Parameters**
 

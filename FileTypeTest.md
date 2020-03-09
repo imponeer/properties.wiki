@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Properties\Tests\Types\FileTypeTest  
+# Imponeer\Properties\Tests\Types\FileTypeTest
 
 
 
@@ -285,7 +285,7 @@ PHPUnit_Framework_Constraint_LessThan matcher object.|
 
 
 
-### FileTypeTest::testIfInitialWasNull  
+### FileTypeTest::testIfInitialWasNull
 
 **Description**
 
@@ -293,9 +293,9 @@ PHPUnit_Framework_Constraint_LessThan matcher object.|
 public testIfInitialWasNull (void)
 ```
 
-Tests if initial was null 
+Tests if initial was null
 
- 
+
 
 **Parameters**
 
@@ -309,7 +309,7 @@ Tests if initial was null
 <hr />
 
 
-### FileTypeTest::testUploadingFromDataUri  
+### FileTypeTest::testUploadingFromDataUri
 
 **Description**
 
@@ -317,9 +317,9 @@ Tests if initial was null
 public testUploadingFromDataUri (void)
 ```
 
-Test uploading from data uri 
+Test uploading from data uri
 
- 
+
 
 **Parameters**
 
@@ -333,7 +333,7 @@ Test uploading from data uri
 <hr />
 
 
-### FileTypeTest::testUploadingFromUrl  
+### FileTypeTest::testUploadingFromUrl
 
 **Description**
 
@@ -341,9 +341,9 @@ Test uploading from data uri
 public testUploadingFromUrl (void)
 ```
 
-Tests uploading from url 
+Tests uploading from url
 
- 
+
 
 **Parameters**
 

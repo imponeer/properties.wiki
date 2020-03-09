@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Properties\PropertiesSupport  
+# Imponeer\Properties\PropertiesSupport
 
 Contains methods for dealing with object properties
 
@@ -39,7 +39,7 @@ Contains methods for dealing with object properties
 
 
 
-### PropertiesSupport::__get  
+### PropertiesSupport::__get
 
 **Description**
 
@@ -47,9 +47,9 @@ Contains methods for dealing with object properties
 public __get (string $name)
 ```
 
-Magic function to get property value by accessing it by name 
+Magic function to get property value by accessing it by name
 
- 
+
 
 **Parameters**
 
@@ -65,7 +65,7 @@ Magic function to get property value by accessing it by name
 <hr />
 
 
-### PropertiesSupport::__isset  
+### PropertiesSupport::__isset
 
 **Description**
 
@@ -73,14 +73,14 @@ Magic function to get property value by accessing it by name
 public __isset (string $name)
 ```
 
-Checks if var exists 
+Checks if var exists
 
- 
+
 
 **Parameters**
 
 * `(string) $name`
-: Var name  
+: Var name
 
 **Return Values**
 
@@ -92,7 +92,7 @@ Checks if var exists
 <hr />
 
 
-### PropertiesSupport::__set  
+### PropertiesSupport::__set
 
 **Description**
 
@@ -100,16 +100,16 @@ Checks if var exists
 public __set (string $name, mixed $value)
 ```
 
-Magic function to work with properties as class variables (set them) 
+Magic function to work with properties as class variables (set them)
 
- 
+
 
 **Parameters**
 
 * `(string) $name`
-: Var name  
+: Var name
 * `(mixed) $value`
-: New value  
+: New value
 
 **Return Values**
 
@@ -119,7 +119,7 @@ Magic function to work with properties as class variables (set them)
 <hr />
 
 
-### PropertiesSupport::assignVar  
+### PropertiesSupport::assignVar
 
 **Description**
 
@@ -127,16 +127,16 @@ Magic function to work with properties as class variables (set them)
 public assignVar (string $key, mixed $value)
 ```
 
-assign a value to a variable 
+assign a value to a variable
 
- 
+
 
 **Parameters**
 
 * `(string) $key`
-: name of the variable to assign  
+: name of the variable to assign
 * `(mixed) $value`
-: value to assign  
+: value to assign
 
 **Return Values**
 
@@ -146,7 +146,7 @@ assign a value to a variable
 <hr />
 
 
-### PropertiesSupport::assignVars  
+### PropertiesSupport::assignVars
 
 **Description**
 
@@ -154,14 +154,14 @@ assign a value to a variable
 public assignVars (array $values)
 ```
 
-Assigns values from array to vars 
+Assigns values from array to vars
 
- 
+
 
 **Parameters**
 
 * `(array) $values`
-: Assoc arary with keys and values to assign  
+: Assoc arary with keys and values to assign
 
 **Return Values**
 
@@ -171,7 +171,7 @@ Assigns values from array to vars
 <hr />
 
 
-### PropertiesSupport::cleanVars  
+### PropertiesSupport::cleanVars
 
 **Description**
 
@@ -179,9 +179,9 @@ Assigns values from array to vars
 public cleanVars (void)
 ```
 
-Returns cleaned vars array 
+Returns cleaned vars array
 
- 
+
 
 **Parameters**
 
@@ -197,7 +197,7 @@ Returns cleaned vars array
 <hr />
 
 
-### PropertiesSupport::doSetFieldAsRequired  
+### PropertiesSupport::doSetFieldAsRequired
 
 **Description**
 
@@ -205,16 +205,16 @@ Returns cleaned vars array
 public doSetFieldAsRequired (string $key, bool $is_required)
 ```
 
-Sets field as required 
+Sets field as required
 
- 
+
 
 **Parameters**
 
 * `(string) $key`
-: Var name  
+: Var name
 * `(bool) $is_required`
-: Is required?  
+: Is required?
 
 **Return Values**
 
@@ -224,7 +224,7 @@ Sets field as required
 <hr />
 
 
-### PropertiesSupport::getChangedVars  
+### PropertiesSupport::getChangedVars
 
 **Description**
 
@@ -232,9 +232,9 @@ Sets field as required
 public getChangedVars (void)
 ```
 
-Gets changes vars 
+Gets changes vars
 
- 
+
 
 **Parameters**
 
@@ -250,7 +250,7 @@ Gets changes vars
 <hr />
 
 
-### PropertiesSupport::getDefaultVars  
+### PropertiesSupport::getDefaultVars
 
 **Description**
 
@@ -258,9 +258,9 @@ Gets changes vars
 public getDefaultVars (void)
 ```
 
-Gets default values for all vars 
+Gets default values for all vars
 
- 
+
 
 **Parameters**
 
@@ -276,7 +276,7 @@ Gets default values for all vars
 <hr />
 
 
-### PropertiesSupport::getProblematicVars  
+### PropertiesSupport::getProblematicVars
 
 **Description**
 
@@ -284,9 +284,9 @@ Gets default values for all vars
 public getProblematicVars (void)
 ```
 
-Gets an array with required but not specified vars 
+Gets an array with required but not specified vars
 
- 
+
 
 **Parameters**
 
@@ -302,7 +302,7 @@ Gets an array with required but not specified vars
 <hr />
 
 
-### PropertiesSupport::getValues  
+### PropertiesSupport::getValues
 
 **Description**
 
@@ -310,18 +310,18 @@ Gets an array with required but not specified vars
 public getValues (mixed $keys, string $format, int $maxDepth)
 ```
 
-Returns the values of the specified variables 
+Returns the values of the specified variables
 
- 
+
 
 **Parameters**
 
 * `(mixed) $keys`
-: An array containing the names of the keys to retrieve, or null to get all of them  
+: An array containing the names of the keys to retrieve, or null to get all of them
 * `(string) $format`
-: Format to use (see getVar)  
+: Format to use (see getVar)
 * `(int) $maxDepth`
-: Maximum level of recursion to use if some vars are objects themselves  
+: Maximum level of recursion to use if some vars are objects themselves
 
 **Return Values**
 
@@ -333,7 +333,7 @@ Returns the values of the specified variables
 <hr />
 
 
-### PropertiesSupport::getVar  
+### PropertiesSupport::getVar
 
 **Description**
 
@@ -341,16 +341,16 @@ Returns the values of the specified variables
 public getVar (string $name, string $format)
 ```
 
-Returns a specific variable for the object in a proper format 
+Returns a specific variable for the object in a proper format
 
- 
+
 
 **Parameters**
 
 * `(string) $name`
-: key of the object's variable to be returned  
+: key of the object's variable to be returned
 * `(string) $format`
-: format to use for the output  
+: format to use for the output
 
 **Return Values**
 
@@ -362,7 +362,7 @@ Returns a specific variable for the object in a proper format
 <hr />
 
 
-### PropertiesSupport::getVarForDisplay  
+### PropertiesSupport::getVarForDisplay
 
 **Description**
 
@@ -370,9 +370,9 @@ Returns a specific variable for the object in a proper format
 public getVarForDisplay (string $name)
 ```
 
-Gets var value for displaying 
+Gets var value for displaying
 
- 
+
 
 **Parameters**
 
@@ -388,7 +388,7 @@ Gets var value for displaying
 <hr />
 
 
-### PropertiesSupport::getVarForEdit  
+### PropertiesSupport::getVarForEdit
 
 **Description**
 
@@ -396,9 +396,9 @@ Gets var value for displaying
 public getVarForEdit (string $name)
 ```
 
-Gets var value for editing 
+Gets var value for editing
 
- 
+
 
 **Parameters**
 
@@ -414,7 +414,7 @@ Gets var value for editing
 <hr />
 
 
-### PropertiesSupport::getVarForForm  
+### PropertiesSupport::getVarForForm
 
 **Description**
 
@@ -422,9 +422,9 @@ Gets var value for editing
 public getVarForForm (string $name)
 ```
 
-Gets var value for form 
+Gets var value for form
 
- 
+
 
 **Parameters**
 
@@ -440,7 +440,7 @@ Gets var value for form
 <hr />
 
 
-### PropertiesSupport::getVarInfo  
+### PropertiesSupport::getVarInfo
 
 **Description**
 
@@ -448,18 +448,18 @@ Gets var value for form
 public getVarInfo (string $key, string $info, mixed $default)
 ```
 
-Returns array of vars or only one var (if name specified) with selected info field 
+Returns array of vars or only one var (if name specified) with selected info field
 
- 
+
 
 **Parameters**
 
 * `(string) $key`
-: Var name  
+: Var name
 * `(string) $info`
-: Var info to get  
+: Var info to get
 * `(mixed) $default`
-: Default response  
+: Default response
 
 **Return Values**
 
@@ -471,7 +471,7 @@ Returns array of vars or only one var (if name specified) with selected info fie
 <hr />
 
 
-### PropertiesSupport::getVarNames  
+### PropertiesSupport::getVarNames
 
 **Description**
 
@@ -479,9 +479,9 @@ Returns array of vars or only one var (if name specified) with selected info fie
 public getVarNames (void)
 ```
 
-Return array of properties names 
+Return array of properties names
 
- 
+
 
 **Parameters**
 
@@ -497,7 +497,7 @@ Return array of properties names
 <hr />
 
 
-### PropertiesSupport::getVars  
+### PropertiesSupport::getVars
 
 **Description**
 
@@ -505,9 +505,9 @@ Return array of properties names
 public getVars (void)
 ```
 
-returns all variables for the object 
+returns all variables for the object
 
- 
+
 
 **Parameters**
 
@@ -523,7 +523,7 @@ returns all variables for the object
 <hr />
 
 
-### PropertiesSupport::initCommonVar  
+### PropertiesSupport::initCommonVar
 
 **Description**
 
@@ -531,18 +531,18 @@ returns all variables for the object
 public initCommonVar (string $varname, bool $displayOnForm, string $default)
 ```
 
-Inits common var 
+Inits common var
 
- 
+
 
 **Parameters**
 
 * `(string) $varname`
-: Var name  
+: Var name
 * `(bool) $displayOnForm`
-: Display on form  
+: Display on form
 * `(string) $default`
-: Default value  
+: Default value
 
 **Return Values**
 
@@ -552,7 +552,7 @@ Inits common var
 <hr />
 
 
-### PropertiesSupport::isChanged  
+### PropertiesSupport::isChanged
 
 **Description**
 
@@ -560,9 +560,9 @@ Inits common var
 public isChanged (void)
 ```
 
-If is object variables has been changed? 
+If is object variables has been changed?
 
- 
+
 
 **Parameters**
 
@@ -578,7 +578,7 @@ If is object variables has been changed?
 <hr />
 
 
-### PropertiesSupport::setVar  
+### PropertiesSupport::setVar
 
 **Description**
 
@@ -586,18 +586,18 @@ If is object variables has been changed?
 public setVar (string $name, mixed $value, array $options)
 ```
 
-Sets var value 
+Sets var value
 
- 
+
 
 **Parameters**
 
 * `(string) $name`
-: Var name  
+: Var name
 * `(mixed) $value`
-: New value  
+: New value
 * `(array) $options`
-: Options to apply when settings values  
+: Options to apply when settings values
 
 **Return Values**
 
@@ -607,7 +607,7 @@ Sets var value
 <hr />
 
 
-### PropertiesSupport::setVarInfo  
+### PropertiesSupport::setVarInfo
 
 **Description**
 
@@ -615,18 +615,18 @@ Sets var value
 public setVarInfo (string $key, string $info, mixed $value)
 ```
 
-Sets var info 
+Sets var info
 
- 
+
 
 **Parameters**
 
 * `(string) $key`
-: Var name  
+: Var name
 * `(string) $info`
-: Var option  
+: Var option
 * `(mixed) $value`
-: Options value  
+: Options value
 
 **Return Values**
 
@@ -636,7 +636,7 @@ Sets var info
 <hr />
 
 
-### PropertiesSupport::setVars  
+### PropertiesSupport::setVars
 
 **Description**
 
@@ -644,14 +644,14 @@ Sets var info
 public setVars (array $var_arr, bool $not_gpc)
 ```
 
-Assign values to multiple variables in a batch 
+Assign values to multiple variables in a batch
 
- 
+
 
 **Parameters**
 
 * `(array) $var_arr`
-: associative array of values to assign  
+: associative array of values to assign
 * `(bool) $not_gpc`
 
 **Return Values**
@@ -662,7 +662,7 @@ Assign values to multiple variables in a batch
 <hr />
 
 
-### PropertiesSupport::toArray  
+### PropertiesSupport::toArray
 
 **Description**
 
@@ -670,9 +670,9 @@ Assign values to multiple variables in a batch
 public toArray (void)
 ```
 
-Returns properties as key-value array 
+Returns properties as key-value array
 
- 
+
 
 **Parameters**
 

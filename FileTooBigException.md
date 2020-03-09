@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Properties\Exceptions\FileTooBigException  
+# Imponeer\Properties\Exceptions\FileTooBigException
 
 Exception thrown when file is too big
 
@@ -35,7 +35,7 @@ Exception
 
 
 
-### FileTooBigException::getMaxSize  
+### FileTooBigException::getMaxSize
 
 **Description**
 
@@ -43,9 +43,9 @@ Exception
 public getMaxSize (void)
 ```
 
-Get maximum filesize allowed 
+Get maximum filesize allowed
 
- 
+
 
 **Parameters**
 
@@ -61,7 +61,7 @@ Get maximum filesize allowed
 <hr />
 
 
-### FileTooBigException::getSize  
+### FileTooBigException::getSize
 
 **Description**
 
@@ -69,9 +69,9 @@ Get maximum filesize allowed
 public getSize (void)
 ```
 
-Return current file size 
+Return current file size
 
- 
+
 
 **Parameters**
 
@@ -87,7 +87,7 @@ Return current file size
 <hr />
 
 
-### FileTooBigException::getSource  
+### FileTooBigException::getSource
 
 **Description**
 
@@ -95,9 +95,9 @@ Return current file size
 public getSource (void)
 ```
 
-Get source what was checked for filesize 
+Get source what was checked for filesize
 
- 
+
 
 **Parameters**
 

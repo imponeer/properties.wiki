@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Properties\Tests\Types\FloatTypeTest  
+# Imponeer\Properties\Tests\Types\FloatTypeTest
 
 
 
@@ -284,7 +284,7 @@ PHPUnit_Framework_Constraint_LessThan matcher object.|
 
 
 
-### FloatTypeTest::testConversions  
+### FloatTypeTest::testConversions
 
 **Description**
 
@@ -292,9 +292,9 @@ PHPUnit_Framework_Constraint_LessThan matcher object.|
 public testConversions (void)
 ```
 
-Test conversions when setting var 
+Test conversions when setting var
 
- 
+
 
 **Parameters**
 
@@ -308,7 +308,7 @@ Test conversions when setting var
 <hr />
 
 
-### FloatTypeTest::testIfInitialWasNull  
+### FloatTypeTest::testIfInitialWasNull
 
 **Description**
 
@@ -316,9 +316,9 @@ Test conversions when setting var
 public testIfInitialWasNull (void)
 ```
 
-Tests if initial was null 
+Tests if initial was null
 
- 
+
 
 **Parameters**
 

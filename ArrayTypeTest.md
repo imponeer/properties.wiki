@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Properties\Tests\Types\ArrayTypeTest  
+# Imponeer\Properties\Tests\Types\ArrayTypeTest
 
 
 
@@ -286,7 +286,7 @@ PHPUnit_Framework_Constraint_LessThan matcher object.|
 
 
 
-### ArrayTypeTest::testConversions  
+### ArrayTypeTest::testConversions
 
 **Description**
 
@@ -294,9 +294,9 @@ PHPUnit_Framework_Constraint_LessThan matcher object.|
 public testConversions (void)
 ```
 
-Test conversions when setting var 
+Test conversions when setting var
 
- 
+
 
 **Parameters**
 
@@ -310,7 +310,7 @@ Test conversions when setting var
 <hr />
 
 
-### ArrayTypeTest::testIfInitialWasNull  
+### ArrayTypeTest::testIfInitialWasNull
 
 **Description**
 
@@ -318,9 +318,9 @@ Test conversions when setting var
 public testIfInitialWasNull (void)
 ```
 
-Tests if initial was null 
+Tests if initial was null
 
- 
+
 
 **Parameters**
 
@@ -334,7 +334,7 @@ Tests if initial was null
 <hr />
 
 
-### ArrayTypeTest::testJsonDecode  
+### ArrayTypeTest::testJsonDecode
 
 **Description**
 
@@ -342,9 +342,9 @@ Tests if initial was null
 public testJsonDecode (void)
 ```
 
-Tests JSON decode 
+Tests JSON decode
 
- 
+
 
 **Parameters**
 
@@ -358,7 +358,7 @@ Tests JSON decode
 <hr />
 
 
-### ArrayTypeTest::testUnserialize  
+### ArrayTypeTest::testUnserialize
 
 **Description**
 
@@ -366,9 +366,9 @@ Tests JSON decode
 public testUnserialize (void)
 ```
 
-Tests PHP unserialize 
+Tests PHP unserialize
 
- 
+
 
 **Parameters**
 

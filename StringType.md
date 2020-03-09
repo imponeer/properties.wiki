@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Properties\Types\StringType  
+# Imponeer\Properties\Types\StringType
 
 Defines string type
 

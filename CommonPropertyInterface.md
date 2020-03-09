@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Properties\CommonPropertyInterface  
+# Imponeer\Properties\CommonPropertyInterface
 
 Interface for defining common vars
 
@@ -20,7 +20,7 @@ Interface for defining common vars
 
 
 
-### CommonPropertyInterface::getControl  
+### CommonPropertyInterface::getControl
 
 **Description**
 
@@ -28,9 +28,9 @@ Interface for defining common vars
 public getControl (void)
 ```
 
-Gets form control options 
+Gets form control options
 
- 
+
 
 **Parameters**
 
@@ -46,7 +46,7 @@ Gets form control options
 <hr />
 
 
-### CommonPropertyInterface::getDataType  
+### CommonPropertyInterface::getDataType
 
 **Description**
 
@@ -54,9 +54,9 @@ Gets form control options
 public getDataType (void)
 ```
 
-Gets datatype 
+Gets datatype
 
- 
+
 
 **Parameters**
 
@@ -72,7 +72,7 @@ Gets datatype
 <hr />
 
 
-### CommonPropertyInterface::getOtherConfig  
+### CommonPropertyInterface::getOtherConfig
 
 **Description**
 
@@ -80,9 +80,9 @@ Gets datatype
 public getOtherConfig (void)
 ```
 
-Gets other config data 
+Gets other config data
 
- 
+
 
 **Parameters**
 
@@ -98,7 +98,7 @@ Gets other config data
 <hr />
 
 
-### CommonPropertyInterface::isRequired  
+### CommonPropertyInterface::isRequired
 
 **Description**
 
@@ -106,9 +106,9 @@ Gets other config data
 public isRequired (void)
 ```
 
-Is required? 
+Is required?
 
- 
+
 
 **Parameters**
 
@@ -124,7 +124,7 @@ Is required?
 <hr />
 
 
-### CommonPropertyInterface::parseValue  
+### CommonPropertyInterface::parseValue
 
 **Description**
 
@@ -132,14 +132,14 @@ Is required?
 public parseValue (mixed $default)
 ```
 
-Parse value 
+Parse value
 
- 
+
 
 **Parameters**
 
 * `(mixed) $default`
-: Default value  
+: Default value
 
 **Return Values**
 

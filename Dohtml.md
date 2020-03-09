@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Properties\CommonProperties\Dohtml  
+# Imponeer\Properties\CommonProperties\Dohtml
 
 Do HTML field type
 
@@ -21,7 +21,7 @@ Imponeer\Properties\CommonPropertyInterface
 
 
 
-### Dohtml::getControl  
+### Dohtml::getControl
 
 **Description**
 
@@ -29,9 +29,9 @@ Imponeer\Properties\CommonPropertyInterface
  getControl (void)
 ```
 
- 
 
- 
+
+
 
 **Parameters**
 
@@ -45,7 +45,7 @@ Imponeer\Properties\CommonPropertyInterface
 <hr />
 
 
-### Dohtml::getDataType  
+### Dohtml::getDataType
 
 **Description**
 
@@ -53,9 +53,9 @@ Imponeer\Properties\CommonPropertyInterface
  getDataType (void)
 ```
 
- 
 
- 
+
+
 
 **Parameters**
 
@@ -69,7 +69,7 @@ Imponeer\Properties\CommonPropertyInterface
 <hr />
 
 
-### Dohtml::getOtherConfig  
+### Dohtml::getOtherConfig
 
 **Description**
 
@@ -77,9 +77,9 @@ Imponeer\Properties\CommonPropertyInterface
  getOtherConfig (void)
 ```
 
- 
 
- 
+
+
 
 **Parameters**
 
@@ -93,7 +93,7 @@ Imponeer\Properties\CommonPropertyInterface
 <hr />
 
 
-### Dohtml::isRequired  
+### Dohtml::isRequired
 
 **Description**
 
@@ -101,9 +101,9 @@ Imponeer\Properties\CommonPropertyInterface
  isRequired (void)
 ```
 
- 
 
- 
+
+
 
 **Parameters**
 
@@ -117,7 +117,7 @@ Imponeer\Properties\CommonPropertyInterface
 <hr />
 
 
-### Dohtml::parseValue  
+### Dohtml::parseValue
 
 **Description**
 
@@ -125,9 +125,9 @@ Imponeer\Properties\CommonPropertyInterface
  parseValue (void)
 ```
 
- 
 
- 
+
+
 
 **Parameters**
 

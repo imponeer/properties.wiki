@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Properties\Exceptions\PropertyIsLockedException  
+# Imponeer\Properties\Exceptions\PropertyIsLockedException
 
 This exception is raised when property is locked from modifying
 

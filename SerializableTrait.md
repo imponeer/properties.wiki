@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Properties\SerializableTrait  
+# Imponeer\Properties\SerializableTrait
 
 
 
@@ -17,7 +17,7 @@
 
 
 
-### SerializableTrait::serialize  
+### SerializableTrait::serialize
 
 **Description**
 
@@ -25,9 +25,9 @@
 public serialize (void)
 ```
 
-Serialize instance to string 
+Serialize instance to string
 
- 
+
 
 **Parameters**
 
@@ -43,7 +43,7 @@ Serialize instance to string
 <hr />
 
 
-### SerializableTrait::unserialize  
+### SerializableTrait::unserialize
 
 **Description**
 
@@ -51,9 +51,9 @@ Serialize instance to string
 public unserialize (mixed $serialized)
 ```
 
-Used when using with unserialize function call 
+Used when using with unserialize function call
 
- 
+
 
 **Parameters**
 
